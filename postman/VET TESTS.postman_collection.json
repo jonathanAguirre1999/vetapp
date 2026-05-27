@@ -1,0 +1,1177 @@
+{
+	"info": {
+		"_postman_id": "1b50ca91-2af9-494d-864e-bd76699dfcc6",
+		"name": "VET TESTS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "53760859",
+		"_collection_link": "https://jonathandac99-8427421.postman.co/workspace/Firebox-Systems-Team's-Workspac~5a0c46bd-7993-4a48-822f-70c75a4050a3/collection/53760859-1b50ca91-2af9-494d-864e-bd76699dfcc6?action=share&source=collection_link&creator=53760859"
+	},
+	"item": [
+		{
+			"name": "propietarios",
+			"item": [
+				{
+					"name": "actualizar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Actualizar un propietario existente",
+									"request": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/actualizar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"actualizar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Propietario actualizado exitosamente",
+											"originalRequest": {
+												"method": "PUT",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/propietarios/actualizar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"propietarios",
+														"actualizar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3275,\n  \"dni\": \"string\",\n  \"nombre\": \"string\",\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"listaMascotas\": [\n    \"string\",\n    \"string\"\n  ]\n}"
+										},
+										{
+											"name": "Propietario no encontrado",
+											"originalRequest": {
+												"method": "PUT",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/propietarios/actualizar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"propietarios",
+														"actualizar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "Not Found",
+											"code": 404,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3275,\n  \"dni\": \"string\",\n  \"nombre\": \"string\",\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"listaMascotas\": [\n    \"string\",\n    \"string\"\n  ]\n}"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "crear",
+					"item": [
+						{
+							"name": "Crear un nuevo propietario",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/propietarios/crear",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"propietarios",
+										"crear"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Propietario creado exitosamente",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"crear"
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 3275,\n  \"dni\": \"string\",\n  \"nombre\": \"string\",\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"listaMascotas\": [\n    \"string\",\n    \"string\"\n  ]\n}"
+								},
+								{
+									"name": "Error en la validacion de datos",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"dni\": \"st\",\n  \"nombre\": \"string\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"crear"
+											]
+										}
+									},
+									"status": "Bad Request",
+									"code": 400,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 3275,\n  \"dni\": \"string\",\n  \"nombre\": \"string\",\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"listaMascotas\": [\n    \"string\",\n    \"string\"\n  ]\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "listar",
+					"item": [
+						{
+							"name": "Listar todos los propietarios",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/propietarios/listar",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"propietarios",
+										"listar"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Lista de propietarios encontrados",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/listar",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"listar"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "[\n  {\n    \"id\": 7768,\n    \"dni\": \"string\",\n    \"nombre\": \"string\",\n    \"apellido\": \"string\",\n    \"celular\": \"string\",\n    \"listaMascotas\": [\n      \"string\",\n      \"string\"\n    ]\n  },\n  {\n    \"id\": 8524,\n    \"dni\": \"string\",\n    \"nombre\": \"string\",\n    \"apellido\": \"string\",\n    \"celular\": \"string\",\n    \"listaMascotas\": [\n      \"string\",\n      \"string\"\n    ]\n  }\n]"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "buscar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Buscar propietario por ID",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/buscar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"buscar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Propietario encontrado",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/propietarios/buscar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"propietarios",
+														"buscar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3275,\n  \"dni\": \"string\",\n  \"nombre\": \"string\",\n  \"apellido\": \"string\",\n  \"celular\": \"string\",\n  \"listaMascotas\": [\n    \"string\",\n    \"string\"\n  ]\n}"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "eliminar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Eliminar un propietario",
+									"request": {
+										"method": "DELETE",
+										"header": [],
+										"url": {
+											"raw": "{{baseUrl}}/propietarios/eliminar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"propietarios",
+												"eliminar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Propietario eliminado exitosamente",
+											"originalRequest": {
+												"method": "DELETE",
+												"header": [],
+												"url": {
+													"raw": "{{baseUrl}}/propietarios/eliminar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"propietarios",
+														"eliminar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "No Content",
+											"code": 204,
+											"_postman_previewlanguage": "text",
+											"header": [],
+											"cookie": [],
+											"body": ""
+										},
+										{
+											"name": "Propietario no encontrado",
+											"originalRequest": {
+												"method": "DELETE",
+												"header": [],
+												"url": {
+													"raw": "{{baseUrl}}/propietarios/eliminar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"propietarios",
+														"eliminar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "Not Found",
+											"code": 404,
+											"_postman_previewlanguage": "text",
+											"header": [],
+											"cookie": [],
+											"body": ""
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		},
+		{
+			"name": "mascotas",
+			"item": [
+				{
+					"name": "actualizar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Actualizar una mascota existente",
+									"request": {
+										"method": "PUT",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/actualizar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"actualizar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Mascota actualizada exitosamente",
+											"originalRequest": {
+												"method": "PUT",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/actualizar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"actualizar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3709,\n  \"nombre\": \"string\",\n  \"especie\": \"string\",\n  \"raza\": \"string\",\n  \"color\": \"string\",\n  \"idPropietario\": 6508,\n  \"nombrePropietario\": \"string\"\n}"
+										},
+										{
+											"name": "Mascota no encontrada",
+											"originalRequest": {
+												"method": "PUT",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json"
+													},
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"body": {
+													"mode": "raw",
+													"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+													"options": {
+														"raw": {
+															"headerFamily": "json",
+															"language": "json"
+														}
+													}
+												},
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/actualizar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"actualizar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "Not Found",
+											"code": 404,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3709,\n  \"nombre\": \"string\",\n  \"especie\": \"string\",\n  \"raza\": \"string\",\n  \"color\": \"string\",\n  \"idPropietario\": 6508,\n  \"nombrePropietario\": \"string\"\n}"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "crear",
+					"item": [
+						{
+							"name": "Crear una nueva mascota",
+							"request": {
+								"method": "POST",
+								"header": [
+									{
+										"key": "Content-Type",
+										"value": "application/json"
+									},
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"body": {
+									"mode": "raw",
+									"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+									"options": {
+										"raw": {
+											"headerFamily": "json",
+											"language": "json"
+										}
+									}
+								},
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/crear",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"crear"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascota creada exitosamente",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"crear"
+											]
+										}
+									},
+									"status": "Created",
+									"code": 201,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 3709,\n  \"nombre\": \"string\",\n  \"especie\": \"string\",\n  \"raza\": \"string\",\n  \"color\": \"string\",\n  \"idPropietario\": 6508,\n  \"nombrePropietario\": \"string\"\n}"
+								},
+								{
+									"name": "Error en la validacion de datos",
+									"originalRequest": {
+										"method": "POST",
+										"header": [
+											{
+												"key": "Content-Type",
+												"value": "application/json"
+											},
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"body": {
+											"mode": "raw",
+											"raw": "{\n  \"color\": \"strin\",\n  \"especie\": \"string\",\n  \"idPropietario\": 3526,\n  \"nombre\": \"string\",\n  \"raza\": \"stri\"\n}",
+											"options": {
+												"raw": {
+													"headerFamily": "json",
+													"language": "json"
+												}
+											}
+										},
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/crear",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"crear"
+											]
+										}
+									},
+									"status": "Bad Request",
+									"code": 400,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "{\n  \"id\": 3709,\n  \"nombre\": \"string\",\n  \"especie\": \"string\",\n  \"raza\": \"string\",\n  \"color\": \"string\",\n  \"idPropietario\": 6508,\n  \"nombrePropietario\": \"string\"\n}"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "listar",
+					"item": [
+						{
+							"name": "Listar todas las mascotas",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/listar",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"listar"
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascotas encontradas",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/listar",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"listar"
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "[\n  {\n    \"id\": 8176,\n    \"nombre\": \"string\",\n    \"especie\": \"string\",\n    \"raza\": \"string\",\n    \"color\": \"string\",\n    \"idPropietario\": 1452,\n    \"nombrePropietario\": \"string\"\n  },\n  {\n    \"id\": 6578,\n    \"nombre\": \"string\",\n    \"especie\": \"string\",\n    \"raza\": \"string\",\n    \"color\": \"string\",\n    \"idPropietario\": 1487,\n    \"nombrePropietario\": \"string\"\n  }\n]"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "filtrar",
+					"item": [
+						{
+							"name": "Filtrar mascotas por especie y raza",
+							"request": {
+								"method": "GET",
+								"header": [
+									{
+										"key": "Accept",
+										"value": "*/*"
+									}
+								],
+								"url": {
+									"raw": "{{baseUrl}}/mascotas/filtrar?especie=string&raza=string",
+									"host": [
+										"{{baseUrl}}"
+									],
+									"path": [
+										"mascotas",
+										"filtrar"
+									],
+									"query": [
+										{
+											"key": "especie",
+											"value": "string"
+										},
+										{
+											"key": "raza",
+											"value": "string"
+										}
+									]
+								}
+							},
+							"response": [
+								{
+									"name": "Mascotas encontradas",
+									"originalRequest": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/filtrar?especie=string&raza=string",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"filtrar"
+											],
+											"query": [
+												{
+													"key": "especie",
+													"value": "string"
+												},
+												{
+													"key": "raza",
+													"value": "string"
+												}
+											]
+										}
+									},
+									"status": "OK",
+									"code": 200,
+									"_postman_previewlanguage": "text",
+									"header": [
+										{
+											"key": "Content-Type",
+											"value": "*/*"
+										}
+									],
+									"cookie": [],
+									"body": "[\n  {\n    \"id\": 8176,\n    \"nombre\": \"string\",\n    \"especie\": \"string\",\n    \"raza\": \"string\",\n    \"color\": \"string\",\n    \"idPropietario\": 1452,\n    \"nombrePropietario\": \"string\"\n  },\n  {\n    \"id\": 6578,\n    \"nombre\": \"string\",\n    \"especie\": \"string\",\n    \"raza\": \"string\",\n    \"color\": \"string\",\n    \"idPropietario\": 1487,\n    \"nombrePropietario\": \"string\"\n  }\n]"
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "buscar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Buscar mascota por ID",
+									"request": {
+										"method": "GET",
+										"header": [
+											{
+												"key": "Accept",
+												"value": "*/*"
+											}
+										],
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/buscar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"buscar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Mascota encontrada",
+											"originalRequest": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Accept",
+														"value": "*/*"
+													}
+												],
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/buscar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"buscar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "OK",
+											"code": 200,
+											"_postman_previewlanguage": "text",
+											"header": [
+												{
+													"key": "Content-Type",
+													"value": "*/*"
+												}
+											],
+											"cookie": [],
+											"body": "{\n  \"id\": 3709,\n  \"nombre\": \"string\",\n  \"especie\": \"string\",\n  \"raza\": \"string\",\n  \"color\": \"string\",\n  \"idPropietario\": 6508,\n  \"nombrePropietario\": \"string\"\n}"
+										}
+									]
+								}
+							]
+						}
+					]
+				},
+				{
+					"name": "eliminar",
+					"item": [
+						{
+							"name": "{id}",
+							"item": [
+								{
+									"name": "Eliminar una mascota existente",
+									"request": {
+										"method": "DELETE",
+										"header": [],
+										"url": {
+											"raw": "{{baseUrl}}/mascotas/eliminar/:id",
+											"host": [
+												"{{baseUrl}}"
+											],
+											"path": [
+												"mascotas",
+												"eliminar",
+												":id"
+											],
+											"variable": [
+												{
+													"key": "id",
+													"value": "6141"
+												}
+											]
+										}
+									},
+									"response": [
+										{
+											"name": "Mascota eliminada exitosamente",
+											"originalRequest": {
+												"method": "DELETE",
+												"header": [],
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/eliminar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"eliminar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "No Content",
+											"code": 204,
+											"_postman_previewlanguage": "text",
+											"header": [],
+											"cookie": [],
+											"body": ""
+										},
+										{
+											"name": "Mascota no encontrada",
+											"originalRequest": {
+												"method": "DELETE",
+												"header": [],
+												"url": {
+													"raw": "{{baseUrl}}/mascotas/eliminar/:id",
+													"host": [
+														"{{baseUrl}}"
+													],
+													"path": [
+														"mascotas",
+														"eliminar",
+														":id"
+													],
+													"variable": [
+														{
+															"key": "id"
+														}
+													]
+												}
+											},
+											"status": "Not Found",
+											"code": 404,
+											"_postman_previewlanguage": "text",
+											"header": [],
+											"cookie": [],
+											"body": ""
+										}
+									]
+								}
+							]
+						}
+					]
+				}
+			]
+		}
+	],
+	"variable": [
+		{
+			"key": "baseUrl",
+			"value": "http://localhost:8080"
+		}
+	]
+}
